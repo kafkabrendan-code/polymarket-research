@@ -1,27 +1,16 @@
-# secrets
+# secrets — NEVER commit
 .env
 .env.*
 !.env.example
-*.key
-*.pem
-secrets/
-config.local.*
-
-# data & state
-data/raw/
-*.db
-*.sqlite
-*.sqlite3
-*.csv
-*.parquet
-*.log
 
 # python
-__pycache__/
-*.py[cod]
 .venv/
-venv/
-.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
 
-# macos
+# streamlit local secrets (if ever used)
+.streamlit/secrets.toml
+
+# os
 .DS_Store
